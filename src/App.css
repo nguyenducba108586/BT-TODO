@@ -1,0 +1,175 @@
+/* Reset mặc định */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f0f2f5;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  justify-content: center;
+  padding-top: 50px;
+  min-height: 100vh;
+}
+
+.container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.todo-card {
+  background: white;
+  width: 500px;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  height: fit-content;
+}
+
+.title {
+  text-align: center;
+  color: #ff4d4d; /* Màu đỏ tiêu đề */
+  font-weight: 800;
+  margin-bottom: 25px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* Input & Button Create */
+.input-group {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.input-group input {
+  flex: 1;
+  padding: 10px 15px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  outline: none;
+  font-size: 14px;
+}
+
+.input-group input:focus {
+  border-color: #0d6efd;
+}
+
+.btn-create {
+  background-color: #0d6efd; /* Xanh dương */
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.btn-create:hover {
+  background-color: #0b5ed7;
+}
+
+/* Filter Tabs */
+.filter-group {
+  display: flex;
+  gap: 0; /* Các nút dính liền nhau hoặc cách xa tùy ý */
+  margin-bottom: 20px;
+  justify-content: space-between;
+}
+
+.btn-filter {
+  flex: 1;
+  padding: 8px 0;
+  background: white;
+  border: 1px solid #eee;
+  cursor: pointer;
+  font-size: 14px;
+  color: #555;
+  margin: 0 5px;
+  border-radius: 4px;
+}
+
+/* Khi nút được chọn */
+.btn-filter.active {
+  border: 1px solid #198754; /* Viền xanh lá */
+  color: #198754;
+  font-weight: bold;
+  background-color: #fff;
+}
+
+/* Danh sách Item */
+.todo-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  border: 1px solid #f0f0f0;
+  border-radius: 6px;
+  background: white;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+  transition: border-color 0.2s;
+}
+
+.todo-item:hover {
+  border-color: #8bb9f9; /* Hover vào hiện viền xanh nhạt */
+}
+
+.todo-text {
+  flex: 1;
+  cursor: pointer;
+  font-size: 15px;
+  color: #333;
+  margin-right: 10px;
+}
+
+/* Gạch ngang khi xong */
+.todo-text.done {
+  text-decoration: line-through;
+  color: #aaa;
+}
+
+/* Nút Action (Xóa, Sửa) */
+.action-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.btn-icon {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+  transition: opacity 0.2s;
+}
+
+.btn-icon:hover {
+  opacity: 0.9;
+}
+
+.btn-delete {
+  background-color: #dc3545; /* Đỏ */
+}
+
+.btn-edit {
+  background-color: #0d6efd; /* Xanh */
+}
+
+.empty-msg {
+  text-align: center;
+  color: #999;
+  margin-top: 20px;
+}
